@@ -1,2 +1,8 @@
 Moj prvy komit
 Server Update, nova aktualizacia
+
+
+1. git clone <URL>
+2. git add .
+3. git commit -m "názov update-u"
+4. git push 
