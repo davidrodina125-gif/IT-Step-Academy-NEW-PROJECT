@@ -6,3 +6,9 @@ Server Update, nova aktualizacia
 2. git add .
 3. git commit -m "názov update-u"
 4. git push 
+
+
+1. git fetch 
+2. git pull
+
+
